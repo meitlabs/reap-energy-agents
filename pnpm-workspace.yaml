@@ -4,3 +4,7 @@ packages:
 ignoredBuiltDependencies:
   - sharp
   - unrs-resolver
+
+# viem pins ws to one exact version, 8.21.0, which has a known flaw (GHSA-37g9-w4hg-h9qr); leave this out once it asks for 8.23.0 or newer.
+overrides:
+  ws@8.21.0: 8.23.2
